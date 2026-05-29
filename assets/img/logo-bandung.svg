@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-labelledby="title desc">
+  <title id="title">Logo Kota Bandung</title>
+  <desc id="desc">Perisai Kota Bandung dengan pita kuning bertuliskan Gemah Ripah Wibawa Mukti.</desc>
+  <defs>
+    <clipPath id="shieldClip">
+      <path d="M105 58H315V168C315 228 279 285 210 327C141 285 105 228 105 168V58Z"/>
+    </clipPath>
+    <style>
+      .outline { fill: none; stroke: #101010; stroke-width: 4; stroke-linejoin: round; }
+      .wave { fill: none; stroke: #15a9e5; stroke-width: 6; stroke-linecap: round; }
+      .txt { font: 700 20px 'Arial', sans-serif; fill: #101010; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#shieldClip)">
+    <rect x="105" y="58" width="210" height="110" fill="#ffe81e"/>
+    <polygon points="132,144 288,144 266,118 154,118" fill="#7abd37"/>
+    <rect x="100" y="149" width="220" height="10" fill="#101010"/>
+    <rect x="100" y="159" width="220" height="16" fill="#ffffff"/>
+    <path d="M120 149v10h18v-10h18v10h18v-10h18v10h18v-10h18v10h18v-10h18v10h18v-10" fill="none" stroke="#101010" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="100" y="175" width="220" height="152" fill="#ffffff"/>
+    <path class="wave" d="M108 188c12 10 24 10 36 0s24-10 36 0 24 10 36 0 24-10 36 0 24 10 36 0 24-10 36 0"/>
+    <path class="wave" d="M108 212c12 10 24 10 36 0s24-10 36 0 24 10 36 0 24-10 36 0 24 10 36 0 24-10 36 0"/>
+    <path class="wave" d="M108 236c12 10 24 10 36 0s24-10 36 0 24 10 36 0 24-10 36 0 24 10 36 0 24-10 36 0"/>
+    <path class="wave" d="M108 260c12 10 24 10 36 0s24-10 36 0 24 10 36 0 24-10 36 0 24 10 36 0 24-10 36 0"/>
+    <path class="wave" d="M108 284c12 10 24 10 36 0s24-10 36 0 24 10 36 0 24-10 36 0 24 10 36 0 24-10 36 0"/>
+  </g>
+
+  <path d="M105 58H315V168C315 228 279 285 210 327C141 285 105 228 105 168V58Z" class="outline"/>
+
+  <g transform="translate(0 2)">
+    <polygon points="44,338 82,338 58,366 20,366" fill="#ffe81e" stroke="#101010" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="376,338 338,338 362,366 400,366" fill="#ffe81e" stroke="#101010" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="66" y="330" width="288" height="42" rx="2" fill="#ffe81e" stroke="#101010" stroke-width="4"/>
+    <text x="210" y="357" text-anchor="middle" class="txt">GEMAH RIPAH WIBAWA MUKTI</text>
+  </g>
+</svg>
